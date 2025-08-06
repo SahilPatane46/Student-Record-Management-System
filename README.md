@@ -22,9 +22,6 @@ Built using **Core Java** and **ArrayList**.
 3. Run: `java StudentManagementSystem`
 4. Follow the menu options.
 
-## 📸 Screenshots
-*(Add CLI screenshots if required)*
-
 ## ✅ Concepts Used
 - Classes and Objects
 - ArrayList
